@@ -17,3 +17,16 @@
     width:70%;
     margin:5px;
 }
+#navbar{
+    border:solid;
+    border-radius: 5px;
+    text-align: center;
+    background-color: aquamarine;
+    margin: 0%;
+    
+}
+#navbar a{
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+}
