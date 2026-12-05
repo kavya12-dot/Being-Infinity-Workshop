@@ -1,3 +1,19 @@
-h1{
-    color:red;
+#card
+{
+    border:solid;
+    width:360px;
+    text-align:center;
+    border-radius:40px;
+    margin:20px auto;
+    overflow:hidden;
+    
+}
+#card img{
+    width:100%;
+}
+#card button{
+    border-radius:20px;
+    padding:4px;
+    width:70%;
+    margin:5px;
 }

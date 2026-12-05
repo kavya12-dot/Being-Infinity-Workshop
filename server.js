@@ -4,8 +4,7 @@ const port= process.env.PORT || 3000;
 
 app.use(express.static("frontend"));
 
-console.log("Iam in server.js");
-console.log("Iam a cse student")
+
 
 
 app.listen(port, function()
